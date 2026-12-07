@@ -1,4 +1,5 @@
 export const exercises = [
+
   {
     id: "m.1",
     title: "Számold meg a korongokat!",
@@ -76,5 +77,6 @@ export const exercises = [
     legacyId: "existing",
     level: 2,
     rangeLabel: "0–20"
-  }
+  },
+  { id: "m.7", title: "Szorzótábla gyakorlása", grades: [2, 3], subject: "Matematika", topic: "Szorzás · 100-as számkör", icon: "✖️", description: "Szorzótáblák korongokkal, segítséggel vagy fejből. Adaptív gyakorlás.", url: "exercises/multiplication.html", legacyId: "multiplication", level: 2, rangeLabel: "1–100" }
 ];
